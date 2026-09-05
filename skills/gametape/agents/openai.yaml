@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gametape"
+  short_description: "Read your recorded activity and daily action logs"
+  default_prompt: "Use $gametape to tell me what I worked on today."
