@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Document the Skills CLI's Node.js 22.20 or newer requirement.
+
 ## 1.0.0
 
 - First public release of the Gametape skill.

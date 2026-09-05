@@ -6,7 +6,7 @@ your daily activity log. The skill reads your own recordings through the
 
 ## Install
 
-With Node.js and npm installed, run:
+With Node.js 22.20 or newer and npm installed, run:
 
 ```bash
 npx skills add ArnavAgrawal03/gametape-skills --skill gametape --global
