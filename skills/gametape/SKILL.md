@@ -11,7 +11,7 @@ each chunk with a vision model, and renders every day as one flat,
 chronological **DSL action log**. This skill lets you read all of that through
 the backend's authenticated JSON API.
 
-- Base URL: `https://gametape.arnav.md` (override with `$GAMETAPE_BASE_URL`)
+- Base URL: `https://gametape.morphik.ai` (override with `$GAMETAPE_BASE_URL`)
 - Auth: `Authorization: Bearer <token>`; the token lives in
   `~/.config/gametape/token` (override with `$GAMETAPE_TOKEN_FILE` or
   `$GAMETAPE_TOKEN`)

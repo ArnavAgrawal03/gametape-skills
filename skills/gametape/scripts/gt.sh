@@ -11,7 +11,7 @@
 # Token: $GAMETAPE_TOKEN, else $GAMETAPE_TOKEN_FILE (default ~/.config/gametape/token).
 set -euo pipefail
 
-BASE_URL="${GAMETAPE_BASE_URL:-https://gametape.arnav.md}"
+BASE_URL="${GAMETAPE_BASE_URL:-https://gametape.morphik.ai}"
 TOKEN_FILE="${GAMETAPE_TOKEN_FILE:-$HOME/.config/gametape/token}"
 
 usage() {

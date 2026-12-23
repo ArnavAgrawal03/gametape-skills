@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Point the default Gametape API base URL at `https://gametape.morphik.ai` (`gametape.arnav.md` remains available).
+
 ## 1.0.1
 
 - Document the Skills CLI's Node.js 22.20 or newer requirement.

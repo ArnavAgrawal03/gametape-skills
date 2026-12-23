@@ -2,7 +2,7 @@
 
 Ask your coding agent what you worked on, find a recorded moment, or inspect
 your daily activity log. The skill reads your own recordings through the
-[Gametape](https://gametape.arnav.md) API.
+[Gametape](https://gametape.morphik.ai) API.
 
 ## Install
 
@@ -61,7 +61,7 @@ for changes and `skills/gametape/VERSION` for the installed version.
 
 ## Configuration
 
-The default API is `https://gametape.arnav.md`. For a self-hosted instance,
+The default API is `https://gametape.morphik.ai`. For a self-hosted instance,
 set `GAMETAPE_BASE_URL`. Set `GAMETAPE_TOKEN_FILE` to use a different token
 file, or provide `GAMETAPE_TOKEN` through your environment. Do not put
 credentials in the skill folder.

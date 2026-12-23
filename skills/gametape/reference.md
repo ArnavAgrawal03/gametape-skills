@@ -1,6 +1,6 @@
 # Gametape API reference (for agents)
 
-Base URL: `https://gametape.arnav.md` (self-hosted deployments differ — respect
+Base URL: `https://gametape.morphik.ai` (self-hosted deployments differ — respect
 `$GAMETAPE_BASE_URL`). All endpoints are under `/api/v1` and speak JSON.
 
 Authenticated endpoints require `Authorization: Bearer <token>`. Tokens are

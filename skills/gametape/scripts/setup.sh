@@ -9,7 +9,7 @@
 # with mode 0600 and is never printed.
 set -euo pipefail
 
-BASE_URL="${GAMETAPE_BASE_URL:-https://gametape.arnav.md}"
+BASE_URL="${GAMETAPE_BASE_URL:-https://gametape.morphik.ai}"
 TOKEN_FILE="${GAMETAPE_TOKEN_FILE:-$HOME/.config/gametape/token}"
 
 usage() {
